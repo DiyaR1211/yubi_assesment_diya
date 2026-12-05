@@ -1,0 +1,247 @@
+{
+  "env": {
+    "python": "3.12.7",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1",
+    "cpu_count": 4,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+    "seed": 0,
+    "universe_size": 20000
+  },
+  "A": {
+    "n_universe": 20000,
+    "n_train_labeled": 5559,
+    "n_cal_labeled": 2769,
+    "n_test": 5000,
+    "fit_seconds": 5.186566206999942,
+    "levels": {
+      "0.2": {
+        "ours": {
+          "coverage_all": 0.787,
+          "coverage_labeled": 0.7987310539302079,
+          "coverage_unlabeled": 0.7716134997688395,
+          "coverage_price_space": 0.787,
+          "coverage_latent_value": 0.9418,
+          "by_bucket": {
+            "0": 0.7831230283911672,
+            "1": 0.8007874015748031,
+            "2": 0.82,
+            "3": 0.7425742574257426
+          },
+          "width_bp": 66.24389243060847,
+          "width_price": 2.8176406699889407,
+          "interval_score_bp": 102.77821613494021,
+          "pinball_bp": 5.138910806747011
+        },
+        "naive_gaussian": {
+          "coverage_all": 0.7832,
+          "by_bucket": {
+            "0": 0.8856466876971609,
+            "1": 0.8,
+            "2": 0.7904,
+            "3": 0.650990099009901
+          },
+          "width_bp": 61.25560249599671,
+          "width_price": 2.700971908901561,
+          "interval_score_bp": 128.73325357647207,
+          "pinball_bp": 6.436662678823603
+        },
+        "plain_split_conformal": {
+          "coverage_all": 0.7632,
+          "by_bucket": {
+            "0": 0.8706624605678234,
+            "1": 0.784251968503937,
+            "2": 0.7712,
+            "3": 0.6204620462046204
+          },
+          "width_bp": 56.31594111682093,
+          "width_price": 2.483219678985776,
+          "interval_score_bp": 129.45015303397756,
+          "pinball_bp": 6.472507651698879
+        }
+      },
+      "0.1": {
+        "ours": {
+          "coverage_all": 0.8898,
+          "coverage_labeled": 0.899894254494184,
+          "coverage_unlabeled": 0.8765603328710125,
+          "coverage_price_space": 0.8898,
+          "coverage_latent_value": 0.9806,
+          "by_bucket": {
+            "0": 0.9029968454258676,
+            "1": 0.8905511811023622,
+            "2": 0.8904,
+            "3": 0.8745874587458746
+          },
+          "width_bp": 87.99679056049808,
+          "width_price": 3.7447088968907543,
+          "interval_score_bp": 125.6618330361438,
+          "pinball_bp": 3.1415458259035955
+        },
+        "naive_gaussian": {
+          "coverage_all": 0.8436,
+          "by_bucket": {
+            "0": 0.9250788643533123,
+            "1": 0.862992125984252,
+            "2": 0.8464,
+            "3": 0.7351485148514851
+          },
+          "width_bp": 78.39377922481648,
+          "width_price": 3.455580601043237,
+          "interval_score_bp": 181.05909885327438,
+          "pinball_bp": 4.5264774713318605
+        },
+        "plain_split_conformal": {
+          "coverage_all": 0.8672,
+          "by_bucket": {
+            "0": 0.9376971608832808,
+            "1": 0.8905511811023622,
+            "2": 0.8728,
+            "3": 0.7632013201320133
+          },
+          "width_bp": 86.99284372377173,
+          "width_price": 3.8339063138469793,
+          "interval_score_bp": 177.01067570662144,
+          "pinball_bp": 4.425266892665538
+        }
+      },
+      "0.05": {
+        "ours": {
+          "coverage_all": 0.9438,
+          "coverage_labeled": 0.9517095523440254,
+          "coverage_unlabeled": 0.9334257975034674,
+          "coverage_price_space": 0.9438,
+          "coverage_latent_value": 0.9932,
+          "by_bucket": {
+            "0": 0.9534700315457413,
+            "1": 0.9377952755905512,
+            "2": 0.9464,
+            "3": 0.9372937293729373
+          },
+          "width_bp": 109.96863870989907,
+          "width_price": 4.683368183480406,
+          "interval_score_bp": 147.13952909917464,
+          "pinball_bp": 1.8392441137396838
+        },
+        "naive_gaussian": {
+          "coverage_all": 0.8784,
+          "by_bucket": {
+            "0": 0.944794952681388,
+            "1": 0.8976377952755905,
+            "2": 0.8856,
+            "3": 0.7813531353135313
+          },
+          "width_bp": 93.11829009562506,
+          "width_price": 4.10332812853072,
+          "interval_score_bp": 257.0676975653022,
+          "pinball_bp": 3.2133462195662785
+        },
+        "plain_split_conformal": {
+          "coverage_all": 0.931,
+          "by_bucket": {
+            "0": 0.9692429022082019,
+            "1": 0.9511811023622048,
+            "2": 0.936,
+            "3": 0.8646864686468647
+          },
+          "width_bp": 124.03048794568,
+          "width_price": 5.458624289412454,
+          "interval_score_bp": 228.24777252918236,
+          "pinball_bp": 2.85309715661478
+        }
+      }
+    },
+    "point_error_price_MAE_vs_latent": {
+      "gbm_model": 0.5519988979888698,
+      "ridge_baseline": 0.6368524730601565
+    },
+    "point_error_spread_MAE_vs_latent_bp": {
+      "gbm_model": 13.410118796415022,
+      "ridge_baseline": 15.656110534283524
+    },
+    "calibration_curve": [
+      [
+        0.95,
+        0.9438
+      ],
+      [
+        0.9,
+        0.8898
+      ],
+      [
+        0.85,
+        0.8432
+      ],
+      [
+        0.8,
+        0.787
+      ],
+      [
+        0.75,
+        0.734
+      ],
+      [
+        0.7,
+        0.6882
+      ],
+      [
+        0.65,
+        0.6408
+      ],
+      [
+        0.6,
+        0.5896
+      ],
+      [
+        0.55,
+        0.5442
+      ],
+      [
+        0.5,
+        0.4872
+      ]
+    ]
+  },
+  "B": {
+    "n_stream": 2779,
+    "alpha": 0.1,
+    "gamma": 0.02,
+    "target": 0.9,
+    "static": {
+      "coverage": 0.3267362360561353,
+      "coverage_last_quarter": 0.03890489913544669,
+      "width_bp": 81.78200397646869
+    },
+    "aci": {
+      "coverage": 0.898524649154372,
+      "coverage_last_quarter": 0.8976945244956772,
+      "width_bp": 317.59112078142465
+    },
+    "rolling": "see report"
+  },
+  "C": {
+    "n_seeds": 10,
+    "n_per_seed": 5000,
+    "target": 0.9,
+    "coverage_mean": 0.9016,
+    "coverage_std": 0.019628550634216455,
+    "coverage_min": 0.8832,
+    "coverage_max": 0.944,
+    "worst_bucket_coverage_mean": 0.8761655897228735,
+    "worst_bucket_coverage_min": 0.8273615635179153,
+    "width_bp_mean": 107.24838263969373
+  },
+  "D": {
+    "batch_size": 100000,
+    "batch_seconds_best": 3.335001207000005,
+    "throughput_bonds_per_sec": 29984.996644110615,
+    "single_bond_latency_ms": {
+      "p50": 33.21110100000624,
+      "p95": 67.58643099992699,
+      "p99": 107.0519760001138
+    }
+  },
+  "total_runtime_seconds": 103.10329818800005
+}

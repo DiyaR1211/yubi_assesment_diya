@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Illiquid bond valuation report</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem}
+table{border-collapse:collapse;margin:.5rem 0 1rem}td,th{border:1px solid #ccc;padding:4px 10px;text-align:right}
+th{background:#f0f0f0}td:first-child,th:first-child{text-align:left}img{max-width:100%}</style></head><body>
+<h1>Illiquid bond valuation: calibration report</h1>
+<h2>Environment</h2><table><tr><th>Key</th><th>Value</th></tr><tr><td>python</td><td>3.12.7</td></tr><tr><td>numpy</td><td>2.5.4</td></tr><tr><td>pandas</td><td>3.0.6</td></tr><tr><td>scikit_learn</td><td>1.9.1</td></tr><tr><td>scipy</td><td>1.18.1</td></tr><tr><td>cpu_count</td><td>4</td></tr><tr><td>platform</td><td>Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36</td></tr><tr><td>seed</td><td>0</td></tr><tr><td>universe_size</td><td>20000</td></tr></table>
+<h2>A. In-distribution coverage</h2><h3>Target 80%</h3><table><tr><th>Method</th><th>Coverage</th><th>Worst-bucket coverage</th><th>Width (bp)</th><th>Interval score (bp)</th><th>Pinball (bp)</th></tr><tr><td>Ours (Mondrian)</td><td>0.787</td><td>0.743</td><td>66.2</td><td>102.8</td><td>5.14</td></tr><tr><td>Plain split conformal</td><td>0.763</td><td>0.620</td><td>56.3</td><td>129.5</td><td>6.47</td></tr><tr><td>Naive Gaussian</td><td>0.783</td><td>0.651</td><td>61.3</td><td>128.7</td><td>6.44</td></tr></table><h3>Target 90%</h3><table><tr><th>Method</th><th>Coverage</th><th>Worst-bucket coverage</th><th>Width (bp)</th><th>Interval score (bp)</th><th>Pinball (bp)</th></tr><tr><td>Ours (Mondrian)</td><td>0.890</td><td>0.875</td><td>88.0</td><td>125.7</td><td>3.14</td></tr><tr><td>Plain split conformal</td><td>0.867</td><td>0.763</td><td>87.0</td><td>177.0</td><td>4.43</td></tr><tr><td>Naive Gaussian</td><td>0.844</td><td>0.735</td><td>78.4</td><td>181.1</td><td>4.53</td></tr></table><h3>Target 95%</h3><table><tr><th>Method</th><th>Coverage</th><th>Worst-bucket coverage</th><th>Width (bp)</th><th>Interval score (bp)</th><th>Pinball (bp)</th></tr><tr><td>Ours (Mondrian)</td><td>0.944</td><td>0.937</td><td>110.0</td><td>147.1</td><td>1.84</td></tr><tr><td>Plain split conformal</td><td>0.931</td><td>0.865</td><td>124.0</td><td>228.2</td><td>2.85</td></tr><tr><td>Naive Gaussian</td><td>0.878</td><td>0.781</td><td>93.1</td><td>257.1</td><td>3.21</td></tr></table>
+<img src="calibration_curve.png" alt="calibration curve">
+<h2>Point accuracy (price MAE vs latent true price)</h2>
+<table><tr><th>Model</th><th>MAE (price points)</th></tr><tr><td>GBM</td><td>0.5520</td></tr><tr><td>Ridge baseline</td><td>0.6369</td></tr></table>
+<h2>B. Regime shift (stress ramp)</h2>
+<table><tr><th>Method</th><th>Coverage</th><th>Last-quarter coverage</th><th>Width (bp)</th></tr><tr><td>Static conformal</td><td>0.327</td><td>0.039</td><td>81.8</td></tr><tr><td>ACI</td><td>0.899</td><td>0.898</td><td>317.6</td></tr></table>
+<img src="stress_rolling_coverage.png" alt="stress coverage">
+<h2>C. Seed sweep (10 seeds, target 90%)</h2>
+<table><tr><th>Mean</th><th>Std</th><th>Min</th><th>Max</th><th>Worst-bucket mean</th></tr><tr><td>0.902</td><td>0.020</td><td>0.883</td><td>0.944</td><td>0.876</td></tr></table>
+<h2>D. Speed</h2>
+<table><tr><th>Metric</th><th>Value</th></tr><tr><td>Batch throughput (bonds/s)</td><td>29985</td></tr><tr><td>Single-bond latency p50 / p95 / p99 (ms)</td><td>33.2 / 67.6 / 107.1</td></tr></table>
+</body></html>
