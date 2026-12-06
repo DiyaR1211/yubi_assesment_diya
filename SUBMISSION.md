@@ -1,7 +1,10 @@
 # Submission Header: Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 Candidate Name: Diya Raghuvanshi
+
 Institution & Roll Identifier: VIT Bhopal University | 23BCE10010
+
 GitHub Repository Link: https://github.com/DiyaR1211/yubi_assesment_diya
+
 Target Commit Hash: d36220c676337179dc25e6ceb963f02fb1348b49
 
 ## 1. Problem Definition
