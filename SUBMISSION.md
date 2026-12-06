@@ -1,8 +1,8 @@
 # Submission Header: Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 Candidate Name: Diya Raghuvanshi
 Institution & Roll Identifier: VIT Bhopal University | 23BCE10010
-GitHub Repository Link: [URL]
-Target Commit Hash: [SHA]
+GitHub Repository Link: https://github.com/DiyaR1211/yubi_assesment_diya
+Target Commit Hash: d36220c676337179dc25e6ceb963f02fb1348b49
 
 ## 1. Problem Definition
 Illiquid bonds rarely trade, so fair value is unobservable and quotes are stale. The task is a point price plus an interval with honest coverage (a 90% interval contains the outcome about 90% of the time), wider where information is poor, and valid under regime shifts. True values are unknowable in real data, so I generate synthetic bonds with a known latent value and verify calibration instead of asserting it.
